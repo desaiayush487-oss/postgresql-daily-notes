@@ -8,3 +8,4 @@ Documenting my daily PostgreSQL practice alongside HindiWaleEngineer's course.
 - [Day 3 - DML & DQL Queries](./day-03-dml-and-dql/notes.md)
 - [Day 4 - SQL Joins (LEFT, RIGHT, FULL, CROSS)](./day-04-joins/notes.md) 
 - [Day 5 - Set Operators (UNION, UNION ALL, INTERSECT, EXCEPT)](./day-05-set-operators/notes.md)
+- [Day 6 - LIKE/ILIKE, IN/NOT IN & Aggregate Functions](./day-06-filtering-and-aggregates/notes.md)
