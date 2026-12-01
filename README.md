@@ -10,3 +10,4 @@ Documenting my daily PostgreSQL practice alongside HindiWaleEngineer's course.
 - [Day 5 - Set Operators (UNION, UNION ALL, INTERSECT, EXCEPT)](./day-05-set-operators/notes.md)
 - [Day 6 - LIKE/ILIKE, IN/NOT IN & Aggregate Functions](./day-06-filtering-and-aggregates/notes.md)
 - [Day 7 - CAST & Maths Operations](./day-07-cast-and-math/notes.md)
+- [Day 8 - Important Information Tables (`information_schema` & `pg_catalog`)](./day-08-information-tables/notes.md)
